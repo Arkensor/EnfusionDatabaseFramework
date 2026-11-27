@@ -2,7 +2,7 @@
 class EDF_Callback
 {
 	ref Managed m_pContext;
-	ref Managed m_pInvokeInstance;
+	Managed m_pInvokeInstance;
 	string m_sInvokeMethod;
 
 	//------------------------------------------------------------------------------------------------
@@ -20,7 +20,7 @@ class EDF_Callback
 	}
 };
 
-class EDF_DataCallbackSingle<Managed T> : EDF_Callback
+class EDF_DataCallbackSingle<Class T> : EDF_Callback
 {
 	//------------------------------------------------------------------------------------------------
 	void OnComplete(T data, Managed context);
@@ -37,7 +37,7 @@ class EDF_DataCallbackSingle<Managed T> : EDF_Callback
 	}
 };
 
-class EDF_DataCallbackMultiple<Managed T> : EDF_Callback
+class EDF_DataCallbackMultiple<Class T> : EDF_Callback
 {
 	//------------------------------------------------------------------------------------------------
 	void OnComplete(array<T> data, Managed context);

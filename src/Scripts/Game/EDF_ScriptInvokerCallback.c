@@ -4,11 +4,11 @@ class EDF_ScriptInvokerCallbackBase
 	protected static ref set<ref EDF_ScriptInvokerCallbackBase> s_CallbackReferences = new set<ref EDF_ScriptInvokerCallbackBase>();
 
 	ref Managed m_pContext;
-	Class m_pInvokeInstance;
+	Managed m_pInvokeInstance;
 	string m_sInvokeMethod;
 
 	//------------------------------------------------------------------------------------------------
-	void EDF_ScriptInvokerCallbackBase(Class invokeInstance, string invokeMethod, Managed context = null)
+	void EDF_ScriptInvokerCallbackBase(Managed invokeInstance, string invokeMethod, Managed context = null)
 	{
 		s_CallbackReferences.Insert(this);
 		m_pInvokeInstance = invokeInstance;
