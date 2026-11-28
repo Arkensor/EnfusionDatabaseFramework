@@ -2,7 +2,7 @@
 class EDF_Callback
 {
 	ref Managed m_pContext;
-	Class m_pInvokeInstance;
+	Managed m_pInvokeInstance;
 	string m_sInvokeMethod;
 
 	//------------------------------------------------------------------------------------------------
@@ -12,7 +12,7 @@ class EDF_Callback
 	}
 
 	//------------------------------------------------------------------------------------------------
-	void EDF_Callback(Class invokeInstance = null, string invokeMethod = string.Empty, Managed context = null)
+	void EDF_Callback(Managed invokeInstance = null, string invokeMethod = string.Empty, Managed context = null)
 	{
 		m_pInvokeInstance = invokeInstance;
 		m_sInvokeMethod = invokeMethod;
